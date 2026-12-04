@@ -1,0 +1,19 @@
+{
+  "name": "yinthway-hmat-tan-v6",
+  "version": "6.0.0",
+  "description": "ရင်သွေးမှတ်တမ်း v6.0 - AI Care & Real-Time Family Android APK",
+  "scripts": {
+    "build:apk": "npx cap sync android && cd android && ./gradlew assembleDebug"
+  },
+  "dependencies": {
+    "@capacitor/android": "^6.0.0",
+    "@capacitor/app": "^6.0.0",
+    "@capacitor/core": "^6.0.0",
+    "@capacitor/local-notifications": "^6.0.0",
+    "@capacitor/splash-screen": "^6.0.0",
+    "@capacitor/status-bar": "^6.0.0"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^6.0.0"
+  }
+}
